@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ledger — Daftar Tugas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="ledger">
+    <header class="ledger__head">
+      <div class="ledger__title-block">
+        <h1 class="ledger__title">Ledger</h1>
+        <p class="ledger__subtitle">catatan tugas harian</p>
+      </div>
+      <div class="ledger__stamp" id="stamp" aria-live="polite">
+        <span class="ledger__stamp-count" id="openCount">0</span>
+        <span class="ledger__stamp-label">terbuka</span>
+      </div>
+    </header>
+
+    <form class="entry-row" id="entryForm" autocomplete="off">
+      <input
+        class="entry-row__input"
+        id="entryInput"
+        type="text"
+        placeholder="Tulis tugas baru…"
+        maxlength="140"
+        required
+      >
+      <button class="entry-row__submit" type="submit" aria-label="Tambah tugas">+</button>
+    </form>
+
+    <div class="filter-bar" role="tablist" aria-label="Saring tugas">
+      <button class="filter-bar__item is-active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+      <button class="filter-bar__item" data-filter="open" role="tab" aria-selected="false">Terbuka</button>
+      <button class="filter-bar__item" data-filter="done" role="tab" aria-selected="false">Selesai</button>
+    </div>
+
+    <ul class="sheet" id="sheet"></ul>
+
+    <p class="empty-note" id="emptyNote" hidden>Belum ada tugas. Ketik satu di atas untuk memulai.</p>
+
+    <footer class="ledger__foot">
+      <span id="doneCount">0 selesai</span>
+      <button class="clear-btn" id="clearDone" hidden>Hapus yang selesai</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
