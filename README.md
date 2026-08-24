@@ -1,4 +1,4 @@
-# Ledger — To-Do List
+# Ledger To-Do List
 
 Aplikasi daftar tugas sederhana bergaya buku catatan (ledger), dibuat dengan HTML, CSS, dan JavaScript murni (tanpa framework).
 
